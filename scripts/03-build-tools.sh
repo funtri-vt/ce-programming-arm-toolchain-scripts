@@ -46,7 +46,7 @@ EOF
 write_wrapper "$WRAPPER_DIR/cc-wrap.sh"  "$TARGET_CC"  "$COMMON_C_LDFLAGS"
 write_wrapper "$WRAPPER_DIR/cxx-wrap.sh" "$TARGET_CXX" "$COMMON_CXX_LDFLAGS"
 
-KNOWN_TOOLS=(cedev-obj convbin convimg convfont)
+KNOWN_TOOLS=(cedev-obj convbin convimg convfont cedev-config)
 
 for tool in "${KNOWN_TOOLS[@]}"; do
   TOOL_DIR="$TOOLCHAIN_BUILD/tools/$tool"

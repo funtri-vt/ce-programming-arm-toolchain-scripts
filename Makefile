@@ -32,7 +32,8 @@ clean-binutils:
 clean-tools:
 	rm -rf build/toolchain-arm64 build/wrappers-arm64 \
 	       dist/CEdev/bin/cedev-obj dist/CEdev/bin/convbin \
-	       dist/CEdev/bin/convimg dist/CEdev/bin/convfont
+	       dist/CEdev/bin/convimg dist/CEdev/bin/convfont \
+	       dist/CEdev/bin/cedev-config
 
 clean-llvm:
 	rm -rf build/llvm-native build/llvm-arm64 \
